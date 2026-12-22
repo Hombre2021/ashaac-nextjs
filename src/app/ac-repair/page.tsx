@@ -204,7 +204,7 @@ export default function ACRepairRootPage() {
 
           <section className={styles.proof} aria-labelledby="ac-proof-heading">
             <p className={styles.proofLabel}>Verified Customer Satisfaction</p>
-            <h2 id="ac-proof-heading">5.0-Star Google Rating (30+ Reviews) &amp; BBB Accredited</h2>
+            <h2 id="ac-proof-heading">5.0-Star Google Rating (30+ Reviews) &amp; BBB A+ Rated</h2>
             <p>
               Homeowners across Salt Lake County trust All Solutions for honest cooling diagnostics, reasonable rates, and lasting repairs. We never push system replacements when an honest, reliable repair can get your cool air flowing again.
             </p>
@@ -219,7 +219,7 @@ export default function ACRepairRootPage() {
                 rel="noopener noreferrer"
                 style={{ fontWeight: 700, color: "#095f91" }}
               >
-                🛡️ BBB Accredited Business
+                🛡️ BBB A+ Rated
               </a>
             </div>
           </section>

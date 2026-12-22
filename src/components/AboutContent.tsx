@@ -53,7 +53,7 @@ export default function AboutContent() {
                 fontWeight: 600,
                 color: "#1e293b",
               }}>
-                <span style={{ background: "#f1f5f9", padding: "6px 14px", borderRadius: 20 }}>🛡️ BBB Accredited Business</span>
+                <span style={{ background: "#f1f5f9", padding: "6px 14px", borderRadius: 20 }}>🛡️ BBB A+ Rated</span>
                 <span style={{ background: "#fef3c7", color: "#92400e", padding: "6px 14px", borderRadius: 20 }}>⭐ 5.0 Google Rating (30+ Reviews)</span>
                 <span style={{ background: "#f1f5f9", padding: "6px 14px", borderRadius: 20 }}>⚡ Licensed &amp; EPA Certified</span>
                 <span style={{ background: "#f1f5f9", padding: "6px 14px", borderRadius: 20 }}>📍 Locally Owned in West Jordan</span>

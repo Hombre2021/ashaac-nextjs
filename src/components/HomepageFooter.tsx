@@ -109,7 +109,7 @@ export default function HomepageFooter() {
             data-label="BbbLink"
             style={{ color: "#38bdf8", fontSize: "0.88rem" }}
           >
-            🛡️ BBB Accredited Profile
+            🛡️ BBB A+ Rated Profile
           </a>
           <a
             href="https://www.facebook.com/AllSolutionsHVACUtah"

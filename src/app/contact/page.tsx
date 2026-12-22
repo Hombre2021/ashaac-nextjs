@@ -302,7 +302,7 @@ export default function ContactPage() {
                   boxShadow: "0 1px 3px rgba(0,0,0,0.06)",
                 }}
               >
-                <span>🛡️</span> BBB Accredited Profile
+                <span>🛡️</span> BBB A+ Rated Profile
               </a>
               <a
                 href="https://www.yelp.com/search?find_desc=All+Solutions+Heating+and+Air+Conditioning&find_loc=West+Jordan%2C+UT"

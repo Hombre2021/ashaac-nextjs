@@ -204,7 +204,7 @@ export default function FurnaceRepairRootPage() {
 
           <section className={styles.proof} aria-labelledby="furnace-proof-heading">
             <p className={styles.proofLabel}>Verified Customer Satisfaction</p>
-            <h2 id="furnace-proof-heading">5.0-Star Google Rating &amp; BBB Accredited</h2>
+            <h2 id="furnace-proof-heading">5.0-Star Google Rating &amp; BBB A+ Rated</h2>
             <p>
               Homeowners across West Jordan and Salt Lake County trust All Solutions for honest heating diagnostics and fair pricing. We never push unnecessary replacements when a simple, reliable repair will get your heat running safely again.
             </p>
@@ -219,7 +219,7 @@ export default function FurnaceRepairRootPage() {
                 rel="noopener noreferrer"
                 style={{ fontWeight: 700, color: "#095f91" }}
               >
-                🛡️ BBB Accredited Business
+                🛡️ BBB A+ Rated
               </a>
             </div>
           </section>
