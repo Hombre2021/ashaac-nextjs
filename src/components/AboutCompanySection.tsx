@@ -59,7 +59,7 @@ export default function AboutCompanySection() {
               </a>
             </div>
             <div className={styles.bbbText} data-label="BBBDescription">
-              Trust and reputation are important to us?view our Better Business Bureau A+ Rated profile.
+              Trust and reputation are important to us&mdash;view our Better Business Bureau A+ Rated profile.
             </div>
             <div style={{ marginTop: 20, display: "flex", gap: 12, flexWrap: "wrap" }}>
               <Link
