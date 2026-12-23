@@ -55,11 +55,11 @@ export default function AboutCompanySection() {
                 rel="noopener noreferrer"
                 style={{ color: "#095f91", textDecoration: "underline", display: "inline-flex", alignItems: "center", gap: "6px" }}
               >
-                Better Business Bureau Accredited Business &#8599;
+                Better Business Bureau A+ Rated Profile &#8599;
               </a>
             </div>
             <div className={styles.bbbText} data-label="BBBDescription">
-              Trust and reputation is important to us, that&apos;s why we are a Better Business Bureau Accredited Business.
+              Trust and reputation are important to us?view our Better Business Bureau A+ Rated profile.
             </div>
             <div style={{ marginTop: 20, display: "flex", gap: 12, flexWrap: "wrap" }}>
               <Link
